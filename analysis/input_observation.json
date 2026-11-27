@@ -1,0 +1,88 @@
+{
+  "version": "2.34.0",
+  "build": "234401",
+  "client": "vng",
+  "inputs": {
+    "Info(4).plist": {
+      "sha256": "82b82addbb854e02c1a42fba9440fe313a23b5af5852d0bbe948c2ea3707f628",
+      "size": 29575
+    },
+    "dump(7).cs": {
+      "sha256": "a013c3635371edb7bf3c5475473d1432f608f698dc68d8a13a4d38d14ba8ae1a",
+      "size": 81826734
+    },
+    "global-metadata(7).dat": {
+      "sha256": "641917b6ef6fff680db9a4e5a9f12d0ab7681efa1ef1dcebc76005b56cc40f88",
+      "size": 30927992
+    },
+    "PLAYTOGETHERVNG": {
+      "sha256": "7a8d7add989bd7f7e585406aa4aa76cf17e6c429009c6303972a117d2bff044d",
+      "size": 94544
+    },
+    "UnityFramework(7)": {
+      "sha256": "11cd891751548cd4692d48630331be73347d8d8c0cff4e11659fcf777d20a2d4",
+      "size": 230572592
+    }
+  },
+  "metadata_format": [
+    4205910959,
+    39
+  ],
+  "field_changes": [],
+  "method_rva_changes": [
+    {
+      "class": "ActorSystem",
+      "signature": "public ActorCharacter get_MyActorCharacter()",
+      "old_rva": "0x37c2520",
+      "rva": "0x39bc940"
+    },
+    {
+      "class": "ActorSystem",
+      "signature": "public Dictionary<long, ActorCharacter> get_OtherActorCharacter()",
+      "old_rva": "0x37c2538",
+      "rva": "0x39bc958"
+    },
+    {
+      "class": "Camera",
+      "signature": "public static Camera get_main()",
+      "old_rva": "0xa16ef0c",
+      "rva": "0xa3efd1c"
+    },
+    {
+      "class": "Camera",
+      "signature": "public Vector3 WorldToViewportPoint(Vector3 position, Camera.MonoOrStereoscopicEye eye)",
+      "old_rva": "0xa16d860",
+      "rva": "0xa3ee670"
+    },
+    {
+      "class": "Camera",
+      "signature": "public Vector3 WorldToViewportPoint(Vector3 position)",
+      "old_rva": "0xa16dd04",
+      "rva": "0xa3eeb14"
+    },
+    {
+      "class": "Transform",
+      "signature": "public Vector3 get_position()",
+      "old_rva": "0xa22fc00",
+      "rva": "0xa4b0e34"
+    },
+    {
+      "class": "ActorControl",
+      "signature": "public virtual void OnJump()",
+      "old_rva": "0x35682d0",
+      "rva": "0x38d3580"
+    },
+    {
+      "class": "ActorDefaultControlPlayer",
+      "signature": "public override void OnJump()",
+      "old_rva": "0x37676f4",
+      "rva": "0x3961610"
+    },
+    {
+      "class": "ActorMiniGameControl",
+      "signature": "public override void OnJump()",
+      "old_rva": "0x385df48",
+      "rva": "0x3a56510"
+    }
+  ]
+}
